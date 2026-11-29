@@ -80,7 +80,7 @@ jobs:
       # o action pode reapontá-los para outro commit sem mudança aqui. O
       # comentário diz a versão; o SHA é o que roda. Ver rigst/ci RUNBOOK 2.4.
       - name: Scan
-        uses: SonarSource/sonarqube-scan-action@e805d875275f728fac1885b413934be6d7c63f65 # v8.4.1
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
